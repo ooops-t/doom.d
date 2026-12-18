@@ -28,12 +28,16 @@
 ;; up, `M-x eval-region' to execute elisp code, and 'M-x doom/reload-font' to
 ;; refresh your font settings. If Emacs still can't find your font, it likely
 ;; wasn't installed correctly. Font issues are rarely Doom print
-(setq doom-font (font-spec :family "Comic Code Ligatures" :size 14))
+(setq doom-font (font-spec
+                 :family "Agave Nerd Font"
+                 :width 'normal
+                 :weight: 'regular
+                 :size 16))
 (defun setup-cjk-fonts ()
   (dolist (charset '(kana han bopomofo))
     (set-fontset-font t charset (font-spec :family "LXGW WenKai Mono"))))
 (add-hook 'doom-init-ui-hook #'setup-cjk-fonts)
-(setq-default line-spacing 0.5)
+;; (setq-default line-spacing 0.5)
 
 ;; There are two ways to load a theme. Both assume the theme is installed and
 ;; available. You can either set `doom-theme' or manually load a theme with the
